@@ -1,8 +1,29 @@
+# =====================================================================
+# Build output and dependency caches
+# =====================================================================
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+node_modules/
 *.gem
-.bundle
-.sass-cache
-_site
+
+# Python environments used for figure generation
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# =====================================================================
+# Editor and operating-system files
+# =====================================================================
+.vscode/
+.idea/
 *.code-workspace
-vendor
-.idea
-.github/copilot-instructions.md
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
