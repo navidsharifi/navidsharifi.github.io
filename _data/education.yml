@@ -1,6 +1,6 @@
 - layout: left
   name: University of Essex
-  qualification: MSC Business Analytics
+  qualification: MSc Business Analytics
   dates: 2026 - 2027
 
 - layout: left
@@ -8,9 +8,9 @@
   dates: 2013 - 2018
   qualification: BSc Industrial Engineering
   description: |
+    My thesis, *Startup Success Prediction Using Machine Learning and Network Analysis*, used crunchbase.com data and network analysis for feature selection, which improved prediction accuracy by 13%.
 
-    Thesis: Startup Success Prediction Using Machine Learning And Network Analysis — leveraging crunchbase.com data and network analysis for feature selection, achieving 13% accuracy improvement.
+    **Course projects**
 
-    Projects:
-    - Management information system development — database design, process modelling, and reporting dashboards.
-    - Work and time evaluation project — data analysis, process optimisation, and reporting.
+    - Management information system development, covering database design, process modelling and reporting dashboards
+    - Work and time evaluation project, covering data analysis, process optimization and reporting
