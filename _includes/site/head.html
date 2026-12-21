@@ -39,7 +39,10 @@
 
   <!-- Main CSS -->
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-  <link rel="shortcut icon" type="image/x-icon" href="{{ site.favicon | default: '/assets/favicon.ico' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ site.favicon | default: '/assets/favicon.ico' | relative_url }}">
+  {%- if site.apple_touch_icon %}
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ site.apple_touch_icon | relative_url }}">
+  {%- endif %}
 
   <!-- Centralized colour palette (from _config.yml) -->
   {%- include site/palette.html -%}

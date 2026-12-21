@@ -1,8 +1,9 @@
 # Site
 
 #description: "Jekyll template, Medium styled, free for bloggers."
-logo: 'assets/images/profile/profile.png'
-favicon: 'assets/images/profile/profile.png'
+logo: 'assets/images/profile/new-profile.jpeg'
+favicon: 'assets/images/profile/favicon-32.png'
+apple_touch_icon: 'assets/images/profile/apple-touch-icon.png'
 baseurl: '/'
 google_analytics: 'UA-46278016-1'
 #disqus: 'demowebsite'
@@ -28,18 +29,19 @@ email: navid.shr.ba@gmail.com
 # Hero (home page header)
 hero_eyebrow: Open to research collaborations
 hero_tagline: >-
-  My work is on decision-making under uncertainty, mainly distributionally robust optimization,
-  optimal transport and mean field games. I come from industrial engineering, with industry
-  experience in project control and data analysis.
+  My research is on generative models for inverse problems, mainly flow matching and its links
+  to optimal transport and mean field games. I also work on distributionally robust optimization.
+  I come from industrial engineering and operational research, with industry experience in
+  project control and system and business analysis.
 hero_facts:
   - label: Focus
-    value: Distributionally robust optimization
+    value: Generative AI for Inverse Problems
   - label: Background
-    value: Industrial engineering and EPC project control
+    value: Industrial Engineering and Operational Research
   - label: Currently
     value: MSc Business Analytics, University of Essex
   - label: Interests
-    value: Optimal transport, mean field games, forecasting, inventory control
+    value: Flow Matching, Optimal Transport, Mean Field Games, Inverse Problems, DRO
 #phone: Your phone number (optional)
 #website: https://navidsharifi.github.io
 
@@ -140,20 +142,24 @@ orcid_username: 0009-0006-1315-3403 # ORCID iD, links to https://orcid.org/<id>
 
 # About Section
 # about_title: About Me (Use this to override about section title)
-about_profile_image: assets/images/profile/profile.png # Path to the profile image
+about_profile_image: assets/images/profile/new-profile.jpeg # Path to the profile image
 about_content: | # this will include new lines to allow paragraphs
-  I am an industrial engineer and an MSc Business Analytics student at the University of Essex. My industry experience covers **EPC project management for large-scale industrial systems**, **business and system analysis in fleet management projects**, and **IT project management with agile methods**.
+  I am an MSc Business Analytics student at the University of Essex, with a background in industrial engineering and operational research. My industry experience covers **EPC project management for large-scale industrial systems**, **system and business analysis in fleet management projects**, and **IT project management with agile methods**.
 
-  My current interest is in how optimization and statistical modelling can support operational decisions under uncertainty. I write open-source PyTorch libraries for these methods and test them on problems such as inventory control, portfolio selection and renewable energy planning.
+  My research interest is in **generative models for inverse problems**, mainly flow matching, and in the closely related areas of optimal transport and mean field games. I also work on distributionally robust optimization, and I write open-source PyTorch libraries for distributionally robust optimization and mean field games. My blog posts study applied problems such as inventory control, portfolio selection and renewable energy planning.
 
 # Research Section (shown below About on the home page)
 research_title: Research
-research_subtitle: Decision-making under distributional uncertainty
+research_subtitle: Generative models for inverse problems
 research_content: |
-  I study decision-making when the data-generating distribution is not known exactly. My main tool is **distributionally robust optimization (DRO)**, which minimizes the worst-case expected loss over an ambiguity set of distributions around a nominal distribution. I work with &phi;-divergence ambiguity sets ([Ben-Tal et al., 2013](https://doi.org/10.1287/mnsc.1120.1641){:target="_blank" rel="noopener"}) and Wasserstein ambiguity sets ([Mohajerin Esfahani and Kuhn, 2018](https://doi.org/10.1007/s10107-017-1172-1){:target="_blank" rel="noopener"}). In both cases, under mild assumptions, **convex duality** turns the inner supremum over distributions into a finite-dimensional convex problem, and this makes the approach tractable. I also use **optimal transport** with entropic regularization ([Cuturi, 2013](https://arxiv.org/abs/1306.0895){:target="_blank" rel="noopener"}), which is fast to compute on a GPU, and **primal-dual saddle-point methods** for the minimax problem.
+  I study inverse problems, where an unknown signal has to be recovered from noisy and indirect measurements through a known forward operator. Such problems are often ill-posed, so the prior has a large effect on the solution. In the Bayesian approach the solution is the posterior distribution of the signal given the measurements ([Stuart, 2010](https://doi.org/10.1017/S0962492910000061){:target="_blank" rel="noopener"}). A pretrained generative model can serve as this prior, and its sampling process is then guided by the likelihood of the measurements. Diffusion posterior sampling ([Chung et al., 2023](https://arxiv.org/abs/2209.14687){:target="_blank" rel="noopener"}) follows this idea for diffusion models, and [Pokle et al. (2024)](https://arxiv.org/abs/2310.04432){:target="_blank" rel="noopener"} adapt it to flow models without any retraining.
+
+  My main tool is **flow matching** ([Lipman et al., 2023](https://arxiv.org/abs/2210.02747){:target="_blank" rel="noopener"}). It trains a continuous normalizing flow by regressing a neural velocity field onto the velocity of a chosen probability path, so the flow does not need to be simulated during training. Flow matching is closely related to **optimal transport** and **mean field games**. When the noise and data samples are paired by an exact optimal transport plan, the learned flow approximates the solution of the dynamic optimal transport problem of [Benamou and Brenier (2000)](https://doi.org/10.1007/s002110050002){:target="_blank" rel="noopener"}, as shown by [Tong et al. (2024)](https://arxiv.org/abs/2302.00482){:target="_blank" rel="noopener"}. The Benamou-Brenier problem can in turn be written as a variational mean field game ([Benamou et al., 2017](https://doi.org/10.1007/978-3-319-49996-3_4){:target="_blank" rel="noopener"}), and [Zhang and Katsoulakis (2023)](https://arxiv.org/abs/2304.13534){:target="_blank" rel="noopener"} describe continuous normalizing flows and score-based generative models through the optimality conditions of a mean field game.
+
+  I also work on **distributionally robust optimization (DRO)**, which minimizes the worst-case expected loss over an ambiguity set of distributions around a nominal distribution. For &phi;-divergence ambiguity sets ([Ben-Tal et al., 2013](https://doi.org/10.1287/mnsc.1120.1641){:target="_blank" rel="noopener"}) and Wasserstein ambiguity sets ([Mohajerin Esfahani and Kuhn, 2018](https://doi.org/10.1007/s10107-017-1172-1){:target="_blank" rel="noopener"}), convex duality turns the inner supremum over distributions into a finite-dimensional convex problem under mild assumptions, and this makes the approach tractable.
 
   ### Current focus
-  I am developing two open-source PyTorch libraries. [Optora](https://navidsharifi.github.io/optora/){:target="_blank" rel="noopener"} implements DRO on a finite support. Its ambiguity sets return the worst-case expectation as a differentiable PyTorch loss, so a model can be trained against it with a standard optimizer. [MeanFlux](https://navidsharifi.github.io/meanflux/){:target="_blank" rel="noopener"} is a pre-alpha library for **mean field games** of supply chains. Mean field games were introduced by [Lasry and Lions (2007)](https://doi.org/10.1007/s11537-007-0657-8){:target="_blank" rel="noopener"} and independently by [Huang et al. (2006)](https://doi.org/10.4310/CIS.2006.v6.n3.a5){:target="_blank" rel="noopener"}. In the supply chain model each firm in a tier controls its inventory against the distribution of all other firms, and the equilibrium solves a coupled system of a Hamilton-Jacobi-Bellman equation and a Fokker-Planck equation. MeanFlux discretizes this system with the monotone finite-difference scheme of [Achdou and Capuzzo-Dolcetta (2010)](https://doi.org/10.1137/090758477){:target="_blank" rel="noopener"}.
+  My current focus is on flow matching models as priors for inverse problems. Alongside this I develop two open-source PyTorch libraries. [Optora](https://navidsharifi.github.io/optora/){:target="_blank" rel="noopener"} implements DRO on a finite support and returns the worst-case expectation as a differentiable PyTorch loss. [MeanFlux](https://navidsharifi.github.io/meanflux/){:target="_blank" rel="noopener"} is a pre-alpha library for mean field games of supply chains, in the sense of [Lasry and Lions (2007)](https://doi.org/10.1007/s11537-007-0657-8){:target="_blank" rel="noopener"} and [Huang et al. (2006)](https://doi.org/10.4310/CIS.2006.v6.n3.a5){:target="_blank" rel="noopener"}. It discretizes the coupled Hamilton-Jacobi-Bellman and Fokker-Planck system with the monotone finite-difference scheme of [Achdou and Capuzzo-Dolcetta (2010)](https://doi.org/10.1137/090758477){:target="_blank" rel="noopener"}.
 
 # Projects Section
 # projects_title: Projects #(Use this to override about projects section title)
