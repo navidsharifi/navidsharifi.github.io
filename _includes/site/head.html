@@ -31,10 +31,6 @@
   <title>{% if page.title and page.url != "/" %}{{ page.title }} · {{ site.name }}{% else %}{{ site.name }} | {{ site.title }}{% endif %}</title>
   {%- seo title=false -%}
 
-  <!-- Font Awesome (kept for icons used inside post content) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
-
   <!-- Main CSS -->
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ site.favicon | default: '/assets/favicon.ico' | relative_url }}">
