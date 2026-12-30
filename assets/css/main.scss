@@ -10,7 +10,8 @@
    ===================================================== */
 
 @import
-  // 1. Base: design tokens, reset and typography
+  // 1. Base: fonts, design tokens, reset and typography
+  "base/fonts",
   "base/tokens",
   "base/base",
   // 2. Layout: site chrome shared by every page
