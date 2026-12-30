@@ -38,13 +38,14 @@ The site is then available at `http://localhost:4000`.
 │   └── analytics/              Google Analytics and Tag Manager snippets
 │
 ├── _sass/                      Stylesheet partials, imported by assets/css/main.scss
-│   ├── base/                   Design tokens and base typography
+│   ├── base/                   Font rules, design tokens and base typography
 │   ├── layout/                 Navbar and footer
 │   ├── components/             Cards, code blocks, interactive figures
 │   └── pages/                  Home page, article body, academic figures and tables
 │
 └── assets/
     ├── css/main.scss           Stylesheet entry point
+    ├── fonts/                  Inter, Instrument Serif and JetBrains Mono, with their licences
     ├── js/                     Site behaviour, citations, figure numbering, interactive figures
     ├── data/blog/<post-slug>/  Data files that drive a post's interactive figures
     ├── images/
