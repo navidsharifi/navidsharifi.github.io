@@ -246,6 +246,6 @@ exclude:
   - LICENSE
   - node_modules/
   - vendor/
-  # Local-only material (also listed in .gitignore)
+  # Local-only material
   - private/
   - "*.tex"
