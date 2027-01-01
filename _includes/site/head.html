@@ -21,7 +21,7 @@
   <link rel="preload" href="{{ '/assets/fonts/inter-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ '/assets/fonts/instrument-serif-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 
-  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {{ site.name }}{% else %}{{ site.name }} | {{ site.title }}{% endif %}</title>
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {{ site.name }}{% else %}{{ site.name }} | {{ site.tagline }}{% endif %}</title>
   {%- seo title=false -%}
 
   <!-- Main CSS -->

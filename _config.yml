@@ -1,6 +1,5 @@
 # Site
 
-#description: "Jekyll template, Medium styled, free for bloggers."
 logo: 'assets/images/profile/new-profile.jpeg'
 favicon: 'assets/images/profile/favicon-32.png'
 apple_touch_icon: 'assets/images/profile/apple-touch-icon.png'
@@ -22,7 +21,15 @@ repository: https://github.com/navidsharifi/navidsharifi.github.io
 
 # Personal info
 name: Navid Sharifi
-title: Business Analyst · Research Project Collaborator
+title: Navid Sharifi # Site name for search engines, share cards and the feed
+tagline: Business Analyst · Research Project Collaborator # Shown under the name on the home page and in the footer
+description: >-
+  Navid Sharifi works on generative models for inverse problems, flow matching, optimal transport, mean field games and distributionally robust optimization.
+url: https://navidsharifi.github.io
+lang: en-GB
+author:
+  name: Navid Sharifi
+  url: https://navidsharifi.github.io/
 email: navid.shr.ba@gmail.com
 
 # Hero (home page header)
@@ -120,6 +127,15 @@ linkedin_username: navid-sharifi-22647b100
 #youtube_username:
 orcid_username: 0009-0006-1315-3403 # ORCID iD, links to https://orcid.org/<id>
 #googlescholar_username:
+
+# The same profiles for search engines (structured data on the home page)
+social:
+  name: Navid Sharifi
+  links:
+    - https://github.com/navidsharifi
+    - https://www.linkedin.com/in/navid-sharifi-22647b100
+    - https://x.com/navidsharifi
+    - https://orcid.org/0009-0006-1315-3403
 
 
 # Additional icon links

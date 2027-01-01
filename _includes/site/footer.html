@@ -3,7 +3,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">N</span><span>{{ site.name }}</span></a>
-        <p>{{ site.title | escape }}</p>
+        <p>{{ site.tagline | escape }}</p>
         {%- if site.email %}<a href="mailto:{{ site.email }}">{{ site.email | escape }}</a>{%- endif %}
       </div>
 
