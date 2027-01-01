@@ -47,6 +47,7 @@ The site is then available at `http://localhost:4000`.
     ├── css/main.scss           Stylesheet entry point
     ├── fonts/                  Inter, Instrument Serif and JetBrains Mono, with their licences
     ├── js/                     Site behaviour, citations, figure numbering, interactive figures
+    │   └── mathjax-3.2.2/      Unmodified subset of MathJax (Apache License 2.0) for formulas
     ├── data/blog/<post-slug>/  Data files that drive a post's interactive figures
     ├── images/
     │   ├── profile/            Profile photo
