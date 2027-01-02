@@ -23,6 +23,9 @@
 
   <title>{% if page.title and page.url != "/" %}{{ page.title }} · {{ site.name }}{% else %}{{ site.name }} | {{ site.tagline }}{% endif %}</title>
   {%- seo title=false -%}
+  {%- if page.layout == 'homepage' -%}
+  {%- include site/person-schema.html -%}
+  {%- endif %}
 
   <!-- Main CSS -->
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">

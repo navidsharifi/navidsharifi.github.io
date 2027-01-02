@@ -30,6 +30,9 @@ lang: en-GB
 author:
   name: Navid Sharifi
   url: https://navidsharifi.github.io/
+affiliation: # University, for the structured data on the home page
+  name: University of Essex
+  url: https://www.essex.ac.uk/
 email: navid.shr.ba@gmail.com
 
 # Hero (home page header)
