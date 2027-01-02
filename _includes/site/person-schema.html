@@ -1,0 +1,24 @@
+{%- comment -%} Structured data about the site owner (schema.org ProfilePage with a Person). Values come from _config.yml. {%- endcomment -%}
+{%- assign home_url = '/' | absolute_url %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": {{ home_url | jsonify }},
+    "mainEntity": {
+      "@type": "Person",
+      "@id": {{ home_url | append: '#person' | jsonify }},
+      "name": {{ site.name | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "image": {{ site.about_profile_image | absolute_url | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "jobTitle": {{ site.tagline | split: ' · ' | jsonify }},
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": {{ site.affiliation.name | jsonify }},
+        "url": {{ site.affiliation.url | jsonify }}
+      },
+      "sameAs": {{ site.social.links | jsonify }}
+    }
+  }
+  </script>
