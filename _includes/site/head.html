@@ -27,6 +27,8 @@
   {%- include site/person-schema.html -%}
   {%- endif %}
 
+  <link rel="alternate" type="application/atom+xml" title="{{ site.name | escape }} - Blog" href="{{ '/feed.xml' | relative_url }}">
+
   <!-- Main CSS -->
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ site.favicon | default: '/assets/favicon.ico' | relative_url }}">

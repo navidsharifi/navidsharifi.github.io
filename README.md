@@ -43,6 +43,8 @@ The site is then available at `http://localhost:4000`.
 │   ├── components/             Cards, code blocks, interactive figures
 │   └── pages/                  Home page, article body, academic figures and tables
 │
+├── feed.xml                    Atom feed of the blog posts
+│
 └── assets/
     ├── css/main.scss           Stylesheet entry point
     ├── fonts/                  Inter, Instrument Serif and JetBrains Mono, with their licences
