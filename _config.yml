@@ -1,6 +1,6 @@
 # Site
 
-logo: 'assets/images/profile/new-profile.jpeg'
+logo: 'assets/images/profile/profile-photo.jpg'
 favicon: 'assets/images/profile/favicon-32.png'
 apple_touch_icon: 'assets/images/profile/apple-touch-icon.png'
 baseurl: '/'
@@ -157,7 +157,7 @@ social:
 
 # About Section
 # about_title: About Me (Use this to override about section title)
-about_profile_image: assets/images/profile/new-profile.jpeg # Path to the profile image
+about_profile_image: assets/images/profile/profile-photo.jpg # Path to the profile image
 about_content: | # this will include new lines to allow paragraphs
   I am an MSc Business Analytics student at the University of Essex, with a background in industrial engineering and operational research. My industry experience covers **EPC project management for large-scale industrial systems**, **system and business analysis in fleet management projects**, and **IT project management with agile methods**.
 
